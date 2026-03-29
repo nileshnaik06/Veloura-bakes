@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 33% 97%;
+    --foreground: 20 25% 15%;
+
+    --card: 30 30% 99%;
+    --card-foreground: 20 25% 15%;
+
+    --popover: 30 30% 99%;
+    --popover-foreground: 20 25% 15%;
+
+    --primary: 20 60% 28%;
+    --primary-foreground: 35 50% 96%;
+
+    --secondary: 33 40% 90%;
+    --secondary-foreground: 20 40% 20%;
+
+    --muted: 30 25% 93%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 28 70% 45%;
+    --accent-foreground: 35 50% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 20 60% 28%;
+
+    --radius: 0.75rem;
+
+    --whatsapp: 142 70% 40%;
+    --whatsapp-foreground: 0 0% 100%;
+
+    --cream: 35 50% 96%;
+    --warm-gold: 38 65% 55%;
+    --chocolate-light: 20 35% 38%;
+
+    --shadow-soft: 0 4px 20px -4px hsl(20 25% 15% / 0.08);
+    --shadow-card: 0 2px 12px -2px hsl(20 25% 15% / 0.06);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
