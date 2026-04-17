@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 
-const WHATSAPP_URL = "https://wa.me/911234567890?text=Hi%20Cocoa%20Patisserie!%20I'd%20like%20to%20place%20an%20order.";
+const WHATSAPP_URL = `${import.meta.env.VITE_WHATSAPP_API}?text=Hi%20Cocoa%20Patisserie!%20I'd%20like%20to%20place%20an%20order.`;
 
 const FloatingWhatsApp = () => (
   <a

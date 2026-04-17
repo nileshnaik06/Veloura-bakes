@@ -28,7 +28,7 @@ const Navbar = () => {
               {l.label}
             </a>
           ))}
-          <a href="tel:+911234567890">
+          <a href="tel:+919755539344">
             <Button size="sm" variant="cta" className="gap-1.5 text-black">
               <Phone className="w-3.5 h-3.5" /> Call Us
             </Button>
@@ -55,7 +55,7 @@ const Navbar = () => {
             </a>
           ))}
           <div className="px-6 pt-2">
-            <a href="tel:+911234567890">
+            <a href="tel:+919755539344">
               <Button size="sm" variant="outline" className="gap-1.5 w-full">
                 <Phone className="w-3.5 h-3.5" /> Call Us
               </Button>

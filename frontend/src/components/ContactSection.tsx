@@ -20,7 +20,7 @@ const ContactSection = () => {
     }
     const text = `Hi! I'm ${form.name}. Phone: ${form.phone}. ${form.message}`;
     window.open(
-      `https://wa.me/911234567890?text=${encodeURIComponent(text)}`,
+      `${import.meta.env.VITE_WHATSAPP_API}?text=${encodeURIComponent(text)}`,
       "_blank",
     );
     toast({ title: "Redirecting to WhatsApp..." });
@@ -81,10 +81,10 @@ const ContactSection = () => {
               <div>
                 <p className="font-semibold text-foreground">Phone</p>
                 <a
-                  href="tel:+911234567890"
+                  href="tel:+91 9755539344"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
-                  +91 12345 67890
+                  +91 9755539344
                 </a>
               </div>
             </div>
@@ -92,9 +92,7 @@ const ContactSection = () => {
               <MapPin className="w-5 h-5 text-primary mt-1 shrink-0" />
               <div>
                 <p className="font-semibold text-foreground">Address</p>
-                <p className="text-muted-foreground">
-                  Raipur, Chhattisgarh
-                </p>
+                <p className="text-muted-foreground">Raipur, Chhattisgarh</p>
               </div>
             </div>
 

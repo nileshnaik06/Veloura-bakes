@@ -2,13 +2,13 @@ import { MessageCircle, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bakery.jpg";
 
-const WHATSAPP_URL = "https://wa.me/911234567890?text=Hi%20Cocoa%20Patisserie!%20I'd%20like%20to%20place%20an%20order.";
+const WHATSAPP_URL = `${import.meta.env.VITE_WHATSAPP_API}?text=Hi%20Velour%20Bakery!%20I'd%20like%20to%20place%20an%20order.`;
 
 const HeroSection = () => (
   <section id="home" className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
     {/* Background */}
     <div className="absolute inset-0">
-      <img src={heroBg} alt="Cocoa Patisserie bakery display" width={1920} height={1080} className="w-full h-full object-cover" />
+      <img src={heroBg} alt="Velour bakery display" width={1920} height={1080} className="w-full h-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-foreground/70 via-foreground/50 to-foreground/30" />
     </div>
 

@@ -8,7 +8,7 @@ import macarons from "@/assets/macarons.jpg";
 import cheesecake from "@/assets/cheesecake.jpg";
 import cinnamonRolls from "@/assets/cinnamon-rolls.jpg";
 
-const WHATSAPP_BASE = "https://wa.me/911234567890?text=";
+const WHATSAPP_BASE = import.meta.env.VITE_WHATSAPP_API;
 
 const products = [
   { name: "Chocolate Truffle Cake", price: "₹799", desc: "Rich dark chocolate layered with silky ganache", img: cakeChocolate },
@@ -40,7 +40,7 @@ const MenuSection = () => (
               </div>
               <p className="text-muted-foreground text-sm mb-4">{p.desc}</p>
               <a
-                href={`${WHATSAPP_BASE}Hi!%20I'd%20like%20to%20order%20${encodeURIComponent(p.name)}`}
+                href={`${WHATSAPP_BASE}?text=Hi!%20I'd%20like%20to%20order%20${encodeURIComponent(p.name)}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >
